@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hamedpakatchi.github.io/sitemap.xml

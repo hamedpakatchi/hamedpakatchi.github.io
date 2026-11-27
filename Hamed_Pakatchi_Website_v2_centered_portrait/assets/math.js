@@ -1,0 +1,1 @@
+window.MathJax={tex:{inlineMath:[['\\(','\\)'],['$','$']],displayMath:[['\\[','\\]'],['$$','$$']],tags:'ams',macros:{RR:'\\mathbb{R}',CC:'\\mathbb{C}',ZZ:'\\mathbb{Z}',NN:'\\mathbb{N}'}},options:{skipHtmlTags:['script','noscript','style','textarea','pre','code']},svg:{fontCache:'global'}};
